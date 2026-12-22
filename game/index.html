@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Place Gets the Lightning — a kart racer where losing arms you</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b4f57; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Last Place Gets the Lightning: a seven-kart, three-lap race around Lantern Bay. Drive with WASD or arrow keys, drift with space, use items with E. The further back you are, the stronger your item."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
